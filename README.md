@@ -38,7 +38,7 @@ Based on the dashboard analysis, the following operational areas require attenti
 
 ### 1. High Exception Rate
 
-**Finding:** The overall exception rate is **49%**, meaning 245 out of 500 invoices fall under the exception category.
+**Finding:** The overall exception rate is **49%**, indicating that a significant proportion of invoices fall under the exception category.
 
 **Business Concern:** A large proportion of invoices are associated with exceptions, highlighting an area that requires further investigation.
 
@@ -101,7 +101,9 @@ Based on the dashboard analysis, the following operational areas require attenti
 - Interactive Slicers
 - Conditional Formatting
 - Data Visualization
+
 ---
+
 ## 📁 Project Files
 [Business Performance Dashboard.xlsx](https://github.com/user-attachments/files/31173018/Business.Performance.Dashboard.xlsx)
 
