@@ -1,6 +1,7 @@
 # Business Performance Dashboard: Invoice Processing & Payment Analytics
 
 ## 📊 Project Overview
+![Business Performance Dashboard](Dashboard.png)
 
 
 An interactive Excel dashboard designed to analyze invoice processing performance, payment methods, regional distribution, user activity, monthly spending, and operational efficiency.
